@@ -1,0 +1,26 @@
+<html>
+
+<head>
+
+</head>
+
+<body>
+    <input type="text" onblur="validateinputfield(event)" id="user" placeholder="Enter User Name "><br>
+
+    <span style="color:red" id="user-message"></span>
+    <script>
+        function validateinputfield(event) {
+            let inputfield = event.target.value;
+            let validate = document.getElementById("user-message");
+
+            if (inputfield.length <= 3) {
+                validate.textContent = "Minimum 5 characters required";
+            }else if (inputfield.length > 10){
+                validate.textContent = "Maximum 10 characters required";
+            }
+        }
+
+    </script>
+</body>
+
+</html>

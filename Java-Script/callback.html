@@ -1,0 +1,37 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALLBACK FUNCTION</title>
+</head>
+<body>
+    <h1>Call Back</h1>
+    <script>
+        function greet(name,callback){
+            console.log("hello "+ name);
+            callback();
+        }
+     
+
+        function bye(){
+            console.log("good bye");
+        }
+
+        greet("maya",bye)
+
+        function makeAPIcall(backback){
+            setTimeout(()=>{
+                const user = {name:"durga",age:23}
+            backback(user)},1000)
+        }
+        function handledata(data){
+            console.log(data)
+
+        }
+        makeAPIcall(handledata)
+
+    </script>
+    
+</body>
+</html>

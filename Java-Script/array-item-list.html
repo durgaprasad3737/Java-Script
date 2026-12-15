@@ -1,0 +1,40 @@
+<html>
+
+<head>
+
+</head>
+
+<body>
+    <h1> list to array items </h1>
+    <span>Element position</span>
+    <input id="position" type="text" placeholder="enter index">
+    <br><br>
+    <span>Element value</span>
+    <input id="value" type="text" placeholder="enter value ">
+    <br><br>
+    <button onclick="displayitems()">Display items. </button>
+    <ul id="list"></ul>
+    <script>
+        let users = ["ana", "sam", "michael", "ray"]
+         
+
+        function displayitems() {
+             let val = document.getElementById('value').value;
+             let position = document.getElementById('position').value;
+             if(position && val){
+                users.splice(position,0,val)
+             }
+            let list = document.getElementById("list");
+            // list.innerHTML ="";
+            for(let user of users){
+                // console.log(user)
+                list.innerHTML +="<li>"+user+"</li>"; 
+            }
+               
+           
+        }
+
+    </script>
+</body>
+
+</html>

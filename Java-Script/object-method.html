@@ -1,0 +1,35 @@
+<html>
+
+<head>
+    <script>
+
+    </script>
+
+</head>
+
+<body>
+    <h1>Object Mehtod </h1>
+    <script>
+        let userdetails={
+            name:"anya",
+            age:3,
+            city:"nn",
+            greet: function(){
+               return "hello " +this.name+",how are you?"; 
+                 
+            },
+
+            hello:function(nam){
+                return  "hello "+this.name+" this is "+nam;
+                return  this.greet()+" this is " +nam;
+
+            }
+            
+
+        }
+      console.log(userdetails.greet()) 
+      console.log(userdetails.hello("tom"))
+    </script>
+</body>
+
+</html>

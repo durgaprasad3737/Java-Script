@@ -1,0 +1,56 @@
+<html>
+
+<head>
+    <script>
+
+    </script>
+
+</head>
+
+<body>
+    <h1>Object </h1>
+    <script>
+        let userdetails = {
+            name: "aya",
+            age: 3,
+            city: "paris",
+            address:{
+                house_no:111,
+            }
+        };
+        console.log(userdetails) 
+        let key="age" 
+        // to access all the keys 
+        console.log(userdetails.name);
+        console.log(userdetails.age);
+        console.log(userdetails.city );
+        // when there is an varible and you want to access the value of it as 
+        // a key for your dictionary 
+        console.log(userdetails[key])  
+        console.log(userdetails["age"])
+
+        // to change the value of the existing key 
+        userdetails.name="anya"
+
+        console.log(userdetails)
+
+        // to add key value pairs to the object 
+        userdetails.email="anya@gmail.com"
+        console.log(userdetails)
+
+        // to delete an element in the object 
+        delete userdetails.city
+        console.log(userdetails)
+
+        // to acces the value by using for loop
+        for (let key in userdetails){
+            console.log(userdetails[key])
+        }
+
+        console.log(userdetails.address.house_no)
+
+
+    </script>
+</body>
+
+</html>

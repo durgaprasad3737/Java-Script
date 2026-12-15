@@ -1,0 +1,43 @@
+
+<html lang="en">
+<head>
+    
+    <title>Arrow Function</title>
+</head>
+<body>
+    <h1>Arrow Function</h1>
+    <script>
+        let add = ()=>{
+            // return 2+2; 
+            console.log(2+2);
+
+        }
+        add();
+
+        const addd =() => 20+20;
+        console.log(addd())
+        // console.log(add());
+
+        const ad =(a,b) => a+b;
+        console.log(ad(100,300))
+
+        const sub = (a,b) =>{
+            if ( typeof a == "number"&& typeof b =="number"){
+                return b-a;
+            }else{
+                return "not a number"
+            }
+        }
+
+        console.log(sub(100,200))
+
+        const square= num  => num** 2;
+        console.log(square(20)) 
+
+        // when we have an object 
+    const user = () => ({name:"hey there"})
+    console.log(user())
+    </script>
+    
+</body>
+</html>
