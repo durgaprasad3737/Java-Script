@@ -1,0 +1,31 @@
+<html>
+
+<head>
+
+    <title>Promise in JavaScript</title>
+</head>
+
+<body>
+    <h1>Promise in JavaScript</h1>
+    <script>
+        
+
+        let myPromise = new Promise(function(resolve, reject){
+            setTimeout(function () {
+
+                resolve("Data received!");
+
+            }, 3000);
+        });
+        myPromise.then(function(result){
+            console.log(result);
+
+        });
+        myPromise.catch(function(reject){
+            console.log(reject);
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+
+<html lang="en">
+<head>
+    
+    <title>Anonyms Function</title>
+</head>
+<body>
+    <h1>Anonyms Function</h1>
+    <script>
+        const add = function(a,b){
+            return a+b
+        }
+        add()
+
+        const sub = function(a,b){
+            return a-b
+        }
+
+        // majorily used in the call back function
+        function operation(fun){ 
+            let x=10
+            let y = 20
+            console.log(fun(x,y))
+        }
+        operation(add)
+        operation(sub)
+
+        const onTime=function(){
+            console.log("on time called")
+        }
+        setTimeout(onTime,2000 )
+ 
+    </script>
+    
+</body>
+</html>

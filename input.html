@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <script>
+           function getinputfieldvalue(){
+            let inputvalue=  document.getElementById('name').value
+            console.log(inputvalue);
+            document.getElementById.innerText=inputvalue
+           }
+           function setinputfieldvalue(){
+            let value = "code here";
+            document.getElementById('name').value = value
+
+           }
+           function removeinputfieldvalue(){
+            
+            document.getElementById('name').value = ""
+
+           }
+        </script>
+
+    </head>
+    <body>
+        <h1 id="heading"></h1>
+        <input type="text" id="name" placeholder="enter your name"><br>
+        
+        <button onclick="getinputfieldvalue()">get value </button>
+        <button onclick="setinputfieldvalue()">set value </button>
+        <button onclick="removeinputfieldvalue()">remove value </button>
+    </body>
+</html>

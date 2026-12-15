@@ -1,0 +1,28 @@
+
+<html>
+<head>
+    <title>function expression</title>
+</head>
+<body>
+    <h1>Function Expression</h1>
+    <script>
+        // fruitExpression("apple") (You will get an error for this)
+        let fruitExpression =  function fruit(items){
+            console.log(items)
+
+        }
+        fruitExpression("apple")
+        // How does the hosting works in the function expression.  well it dosent work with the function expression  
+    let recursionX= function recursion(val){
+        console.log(val);
+        console.log(recursion.length); 
+        if (val>0){
+            recursion(val-1)
+
+        }
+    }
+    recursionX(10)
+
+    </script>
+</body>
+</html>

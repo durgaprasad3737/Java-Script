@@ -1,0 +1,48 @@
+<html>
+
+<head>
+    <script>
+
+    </script>
+
+</head>
+
+<body>
+    <h1>Display_Add - Object data with UI </h1>
+    <input id="key" placeholder="enter key" type="text">
+    <input id="value" placeholder="enter value" type="text">
+    <button id="detail" onclick="addnewdata()">Add New Detail</button><br>.
+    <ul id="user"></ul>
+    <script>
+        let userdetails = {
+            name: "maya",
+            age: 32,
+            city: "kansas"
+        }
+        function displayobjectdata(){
+            let userEl= document.getElementById('user');
+            // userEl.innerHTML=""
+            for(let key in userdetails){
+                userEl.innerHTML +="<li>"+key +" is "+userdetails[key]+"</li>";
+            }
+
+        }
+        // displayobjectdata()
+
+        function addnewdata(){
+             let key = document.getElementById('key').value
+             let value = document.getElementById('value').value
+             userdetails[key]=value
+             console.log(userdetails)
+             displayobjectdata()
+
+
+        }
+
+
+
+
+    </script>
+</body>
+
+</html>
